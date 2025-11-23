@@ -2,6 +2,8 @@
 
 Scaffold for a Python project for a reinforcement learning maze game.
 
+![CI](https://github.com/<your-user>/rl-maze-game/actions/workflows/ci.yml/badge.svg)
+
 ## Quick start
 
 - Create a virtual environment:
