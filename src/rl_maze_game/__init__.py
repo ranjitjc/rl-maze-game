@@ -1,3 +1,5 @@
 """rl_maze_game package"""
 
-__all__ = ["game", "cli"]
+from .game import move_agent
+
+__all__ = ["move_agent"]

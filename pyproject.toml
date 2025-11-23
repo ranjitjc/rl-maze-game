@@ -11,10 +11,13 @@ license = { file = "LICENSE" }
 authors = [ { name = "Your Name" } ]
 requires-python = ">=3.9"
 
+[project.scripts]
+rl-maze-game = "rl_maze_game.cli:main"
+
 [tool.poetry.dev-dependencies]
 pytest = "^7.0"
 
 [tool.pytest]
 minversion = "6.0"
-addopts = "-q"
-python_files = "tests/*.py"
+addopts = ["-q"]
+python_files = ["tests/*.py"]
